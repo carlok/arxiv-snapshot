@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-19T11:00:19+00:00",
+  "window_days": 21,
+  "created_from": "2026-11-28",
+  "count": 3458,
+  "min_id": "2611.00138",
+  "max_id": "2612.29423",
+  "sets": {
+    "math": "2026-12-19",
+    "cs": "2026-12-19"
+  },
+  "sha256": "cf80f45aa25dfbd33e0cfb9c697ce765f8d3ea229a950eedf76619cb87361af7",
+  "file": "entries.jsonl.gz",
+  "note": "sorted by arXiv id; 'created' can be a later version's date; ids older than the month of created_from are excluded"
+}
